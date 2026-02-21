@@ -1,0 +1,24 @@
+.welcome {
+  text-align: center;
+  padding: 20px;
+}
+
+.welcome h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.welcome button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.welcome button:hover {
+  background: #2563eb;
+}
